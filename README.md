@@ -96,8 +96,4 @@ Rscript analyse_maroc4.R   # run the R analysis
 
 ## Authors
 
-**Aymane El Attar** and **Mahmoud Snidi** (Group 3)
-
-Supervised by **Prof. BARAKA Achraf Chakir**
-
-Master Intelligent Processing Systems, Faculty of Sciences of Rabat, Mohammed V University (2026–2027)
+**Aymane El Attar** and **Mahmoud Snidi**
